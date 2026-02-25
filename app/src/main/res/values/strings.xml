@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">exp 2(b)</string>
+    <string name="zero" />
+    <string name="c" />
+    <string name="sin" />
+    <string name="cos" />
+    <string name="tan" />
+    <string name="log" />
+    <string name="sqrt" />
+    <string name="divide" />
+</resources>
